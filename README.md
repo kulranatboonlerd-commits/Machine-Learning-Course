@@ -23,8 +23,7 @@ Course materials for Machine Learning, including lectures, laboratory exercises,
 - ML-12: Applications II
 
 ## 🛠️ Technologies
-Python • Jupyter Notebook • NumPy • Pandas • Scikit-learn • TensorFlow • OpenCV
-
+Python 
 ## 📂 Repository Includes
 - 💻 Laboratory Exercises
 - 🐍 Python Source Code
