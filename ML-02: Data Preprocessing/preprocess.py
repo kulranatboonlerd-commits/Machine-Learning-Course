@@ -1,10 +1,5 @@
 # preprocess.py
 # Step 2: Prepare EEG data for clustering
-#   2.1 Drop trailing/empty columns (e.g., Unnamed: 32) and all-NaN columns
-#   2.2 Select numeric channel features and drop any remaining NaN rows
-#   2.3 Scale features using StandardScaler
-# Input : results/eeg_raw.csv (or passed DataFrame)
-# Output: results/eeg_features.csv and results/eeg_scaled.csv
 
 import os
 import pandas as pd
