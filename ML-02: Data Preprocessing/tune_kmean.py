@@ -1,5 +1,5 @@
 # tune_kmean.py
-# Step 6: Fine-tune K-Means by changing its parameters
+# Step 5: Fine-tune K-Means by changing its parameters
 
 import os
 import time
