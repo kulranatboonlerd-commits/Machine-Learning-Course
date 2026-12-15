@@ -1,0 +1,3 @@
+model,n_clusters,n_samples,silhouette,davies_bouldin,calinski_harabasz
+KMeans k=3,3,8064,0.5536,0.8051,2419.0295
+KMeans k=2,2,8064,0.5349,0.9027,1970.4024
