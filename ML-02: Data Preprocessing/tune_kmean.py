@@ -1,27 +1,5 @@
 # tune_kmean.py
 # Step 6: Fine-tune K-Means by changing its parameters
-#
-# Experiment 1 - Grid search
-#   n_clusters : 2, 3, 4, 5, 6
-#   init       : k-means++, random
-#   n_init     : 1, 10, 20
-#   max_iter   : 10, 100, 300
-#   algorithm  : lloyd, elkan
-#   scaler     : standard, minmax, robust   (how features are scaled before K-Means)
-#
-# Experiment 2 - Stability test
-#   run the same setting with 10 different random seeds
-#   to see how much init and n_init change the result
-#
-# The best setting is chosen by silhouette score (no label needed),
-# because clustering is unsupervised.
-#
-# Input : results/eeg_features.csv, results/cluster_result.csv
-# Output: results/tuning_result.csv
-#         results/tuning_best_per_k.csv
-#         results/tuning_stability.csv
-#         results/cluster_result_tuned.csv
-#         results/cluster_summary_tuned.csv
 
 import os
 import time
