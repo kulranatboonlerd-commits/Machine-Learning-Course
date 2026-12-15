@@ -1,14 +1,5 @@
 # evaluation.py
 # Step 4: Evaluate clustering result
-#   Internal metrics (no ground-truth label needed):
-#       - Silhouette score       (higher is better, -1 to 1)
-#       - Davies-Bouldin index   (lower is better)
-#       - Calinski-Harabasz      (higher is better)
-# Input : results/eeg_features.csv, results/cluster_result.csv
-# Output: results/evaluation.csv
-#         results/cluster_summary_k3.csv
-#         results/cluster_summary_k2.csv
-
 import os
 import pandas as pd
 from sklearn.metrics import (
