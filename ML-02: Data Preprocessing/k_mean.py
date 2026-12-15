@@ -1,5 +1,6 @@
 # k_mean.py
 # Step 3: K-Means clustering
+
 import os
 import pandas as pd
 from sklearn.cluster import KMeans
