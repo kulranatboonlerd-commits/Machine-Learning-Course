@@ -35,6 +35,3 @@ ML-02-Clustering/
 ├── results/               # Generated .csv tables and cluster assignments
 └── figures/               # Generated .png visualizations
 
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install --upgrade pip
