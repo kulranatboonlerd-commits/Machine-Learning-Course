@@ -1,8 +1,5 @@
 # load_data.py
 # Step 1: Load raw EEG features from samnikolas/eeg-dataset
-# Each row = 1 EEG sample across 32 channels (plus trailing Unnamed: 32 if present)
-# Output: results/eeg_raw.csv
-
 import os
 import kagglehub
 import pandas as pd
