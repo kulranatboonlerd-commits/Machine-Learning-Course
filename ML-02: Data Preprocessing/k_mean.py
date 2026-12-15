@@ -1,14 +1,5 @@
 # k_mean.py
 # Step 3: K-Means clustering
-#   3.1 Standardize features (mean = 0, std = 1)
-#   3.2 Elbow method + silhouette for k = 2..10 to choose k
-#   3.3 Train K-Means with k = 3 (main) and k = 2 (binary comparison)
-#   3.4 Reduce to 2D with PCA (only for plotting)
-# Input : results/eeg_features.csv
-# Output: results/elbow_result.csv
-#         results/cluster_result.csv
-#         results/cluster_centers.csv
-
 import os
 import pandas as pd
 from sklearn.cluster import KMeans
