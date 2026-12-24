@@ -23,7 +23,7 @@ Course materials for Machine Learning, including lectures, laboratory exercises,
 - **ML-12:** Applications II
 
 ## 🛠️ Technologies
-Python 
+Python Visual Studio Code
 ## 📂 Repository Includes
 💻 Laboratory Exercises — Hands-on notebooks and practice labs
 
