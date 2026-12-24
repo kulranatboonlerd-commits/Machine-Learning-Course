@@ -33,7 +33,6 @@ Python
 
 🚀 Course Projects — End-to-end applied ML projects
 
-📚 Additional Learning Resources — Reference guides and datasets
----
+
 
 
