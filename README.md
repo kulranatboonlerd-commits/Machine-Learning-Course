@@ -25,14 +25,15 @@ Course materials for Machine Learning, including lectures, laboratory exercises,
 ## 🛠️ Technologies
 Python 
 ## 📂 Repository Includes
-- 💻 Laboratory Exercises
-- 🐍 Python Source Code
-- 📝 Assignments
-- 🚀 Course Projects
-- 📚 Learning Resources
+💻 Laboratory Exercises — Hands-on notebooks and practice labs
 
+🐍 Python Source Code — Clean implementations of ML algorithms
+
+📝 Assignments — Weekly exercises and coursework
+
+🚀 Course Projects — End-to-end applied ML projects
+
+📚 Additional Learning Resources — Reference guides and datasets
 ---
 
-⭐ **Research • Teaching • Innovation**
 
-**Explore. Learn. Experiment. Innovate.**
