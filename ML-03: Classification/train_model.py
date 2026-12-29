@@ -20,7 +20,6 @@ import load_data
 def preprocess(df: pd.DataFrame) -> tuple[pd.DataFrame, pd.Series]:
     data = df.copy()
 
-    # แปลง TotalCharges ที่มักมีช่องว่างให้เป็นตัวเลข แล้วจัดการค่าหาย
     data["TotalCharges"] = pd.to_numeric(data["TotalCharges"], errors="coerce")
     data["TotalCharges"] = data["TotalCharges"].fillna(data["TotalCharges"].median())
 
@@ -30,7 +29,6 @@ def preprocess(df: pd.DataFrame) -> tuple[pd.DataFrame, pd.Series]:
     y = (data[config.TARGET_COL] == "Yes").astype(int)
     X = data.drop(columns=[config.TARGET_COL])
 
-    # แปลงฟีเจอร์หมวดหมู่เป็นตัวเลข
     X = pd.get_dummies(X, drop_first=False)
     return X, y
 
